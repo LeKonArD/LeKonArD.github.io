@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonard Konle · Computational Literary Studies</title>
+<meta name="description" content="Leonard Konle is a postdoctoral researcher in computational literary studies, working on language models, plot and emotion analysis of German literature, poetry and popular fiction.">
+<link rel="canonical" href="${site_url}">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Leonard Konle · Computational Literary Studies">
+<meta property="og:description" content="Postdoc in Computational Literary Studies: language models, plot and emotion analysis of German literature.">
+<meta property="og:url" content="${site_url}">
+<meta property="og:image" content="${site_url}konle.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">${json_ld}</script>
+<script data-goatcounter="https://konle.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<nav class="data" aria-label="Sections">
+  <b>Leonard Konle</b>
+  <div><a href="#about">about</a><a href="#research">complexity</a><a href="#projects">projects</a><a href="#publications">publications</a><a href="#talks">talks</a><a href="#teaching">teaching</a><a href="#reviewing">reviewing</a></div>
+</nav>
+<header>
+  <div>
+    <h1>Leonard Konle</h1>
+    <div class="role">Postdoc in Computational Literary Studies</div>
+    <div class="links data">
+      <a href="https://scholar.google.com/citations?hl=de&amp;user=JbLlt5IAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0001-5833-0414">ORCID</a><a href="https://github.com/LeKonArD">GitHub</a><a href="mailto:leonardkonle@gmail.com">leonardkonle@gmail.com</a>
+    </div>
+  </div>
+  <img src="konle.jpg" alt="Portrait of Leonard Konle" width="170" height="170">
+</header>
+</div></div>
+
+<main>
+<div class="wrap">
+<section id="about">
+  <div class="ctrl" role="group" aria-label="Annotation layers">
+    <span>Annotate this text:</span>
+    <button aria-pressed="false" data-c="en">entities</button>
+    <button aria-pressed="false" data-c="sp">speech</button>
+  </div>
+  <div class="bio" id="bio">
+    <p class="txt">I am a postdoc at the <span class="e" data-t="ORG">Chair of Computational Philology</span> at the <span class="e" data-t="ORG">University of Würzburg</span>. My doctoral thesis, defended in <span class="e" data-t="DATE">July 2026</span>, proposes a computational representation of plot structures in genre literature.</p>
+    <p class="txt">My research has three areas. The first is narrative structure: scene segmentation, character presence, subplots and temporal order, and the induction of motif repertoires for genres such as <span class="e" data-t="GENRE">romance</span> and <span class="e" data-t="GENRE">science fiction</span>, studied mainly on <span class="e" data-t="GENRE">Heftromane</span>. The second is the literary history of <span class="e" data-t="LANG">German</span> poetry between <span class="e" data-t="PERIOD">Realism</span> and <span class="e" data-t="PERIOD">Modernism</span>, with <span class="e" data-t="PER">Simone Winko</span>, <span class="e" data-t="PER">Merten Kröncke</span> and <span class="e" data-t="PER">Fotis Jannidis</span>: text similarity, emotion annotation and Bayesian models of the factors of literary change between <span class="e" data-t="DATE">1850 and 1920</span>. The third is resources and methods: <span class="e" data-t="SOFTWARE">LLpro</span>, a processing pipeline for literary <span class="e" data-t="LANG">German</span>, the Heftroman corpus of 437 million tokens, domain-adapted language models, and evaluations of large language models as annotators.</p>
+    <p class="txt">The question I am currently most interested in: <span class="q">“How can reading, abstraction and comparison be delegated to language models, and how can their results be validated?”</span></p>
+  </div>
+</section>
+</div>
+
+<div class="band" data-step="0"><div class="wrap">
+<section id="research">
+  <h2>Text complexity</h2>
+  <p class="sub">One text, five ways a computer can read it. Drag the slider; the metrics are computed from the representation you see.</p>
+  <div class="reg">
+    <div>
+      <div class="slider">
+        <input id="lvl" type="range" min="0" max="4" step="1" value="0" aria-label="Representation of the text">
+        <div class="ticks" id="ticks"></div>
+      </div>
+      <p id="vnote"></p>
+      <p id="stmt">${statement}</p>
+    </div>
+    <div class="metrics" id="metrics"></div>
+  </div>
+</section>
+</div></div>
+
+<div class="wrap">
+<section id="projects">
+  <h2>Projects</h2>
+  <ul class="talks projects">
+    <li><div class="logo"></div><div>
+      <span class="t" lang="de">Medium – Ware – Werk: Der deutsche Heftroman von 1913 bis zur Gegenwart</span><span class="meta">DFG Research Unit FOR 5805 · since 2026</span>
+      <ul>
+        <li><span class="t" lang="de">Teilprojekt 4: Handlungsmuster im Heftroman. Ereignisbasierte Plotanalysen von Science Fiction und erotischen Liebesromanen</span><span class="meta">since 2026</span></li>
+      </ul>
+    </div></li>
+    <li><div class="logo"></div><div>
+      <a class="t" lang="de" href="https://www.informatik.uni-wuerzburg.de/datascience/projects/nlp/litbert/">BERT mit Figur: Um Wissensgraphen angereicherte neuronale Sprachmodelle zur Analyse der Darstellung literarischer Figuren (LitBERT)</a><span class="meta">DFG · with the Data Science Chair, University of Würzburg · <a href="https://gepris.dfg.de/project/529659926">GEPRIS</a> · since 2025</span>
+    </div></li>
+    <li><div class="logo"><img src="logos/textplus.svg" alt="" width="48" height="48" loading="lazy"></div><div>
+      <a class="t" lang="de" href="https://text-plus.org/ueber-uns/arbeitsbereiche/collections/">Text+: Text- und sprachbasierte Forschungsdaten nutzen und erhalten</a><span class="meta">National Research Data Infrastructure (NFDI) · Task Area Collections · 2023–2026</span>
+    </div></li>
+    <li><div class="logo"><img src="logos/spp-cls.svg" alt="" width="128" height="27" loading="lazy"></div><div>
+      <a class="t" lang="en" href="https://dfg-spp-cls.github.io/">Computational Literary Studies</a><span class="meta">DFG Priority Programme SPP 2207 · 2020–2026</span>
+      <ul>
+        <li><a class="t" lang="en" href="https://dfg-spp-cls.github.io/projects_en/2020/01/24/TP-Literary_Change/">Literary Change: German Poetry between Realism and Early Modernism and Its Relation to Literary, Cultural and Social Developments</a><span class="meta">2023–2026</span></li>
+        <li><a class="t" lang="en" href="https://www.germanistik.uni-wuerzburg.de/en/lehrstuehle/computerphilologie/forschung/projekte/modern-poetry/">The Beginnings of Modern Poetry: Modeling Literary History with Text Similarities</a><span class="meta">2020–2023</span></li>
+      </ul>
+    </div></li>
+    <li><div class="logo"><img src="logos/kallimachos.png" alt="" width="128" height="51" loading="lazy"></div><div>
+      <a class="t" lang="de" href="https://kallimachos.de/Projektbeschreibung">Kallimachos: Zentrum für digitale Edition und quantitative Analyse</a><span class="meta">BMBF e-Humanities · University of Würzburg · 2017–2020</span>
+    </div></li>
+  </ul>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="allbib"><a href="publications.bib" download>download all as BibTeX</a></p>
+  <div id="pubs">
+${publications}
+  </div>
+</section>
+
+<section id="talks">
+  <h2>Talks</h2>
+  <h3>Invited talks</h3>
+  <ul class="talks">
+    <li><span class="t" lang="de">Wie komplex ist ein Text? Lexikalische, syntaktische und narrative Komplexität in der deutschsprachigen Gegenwartsliteratur</span><span class="meta">Guest lecture · Universität Mannheim · 3 November 2026 · DE</span></li>
+    <li><span class="t" lang="de">Lesen und lesen lassen: KI zur Analyse von Heftromanen</span><span class="meta">Zugang gestalten! 2025 // Künstliche Intelligenz · Deutsche Nationalbibliothek, Leipzig · 23 October 2025 · DE</span></li>
+    <li><a class="t" lang="en" href="https://cesta.stanford.edu/events/worlds-words-computational-insights-german-science-fiction">Worlds of Words: Computational Insights into German Science Fiction</a><span class="meta">with F. Jannidis and T. Hagen · Tuesday Lunch Seminar, CESTA, Stanford University · 18 February 2025 · EN</span></li>
+    <li><span class="t" lang="de">Literaturwissenschaft und KI: Ein Werkstattbericht aus den Computational Literary Studies</span><span class="meta">Guest lecture · Seminar „KI und Literatur“, Code &amp; Culture · Universität Potsdam · 29 January 2025 · DE</span></li>
+    <li><span class="t" lang="de">Science Fiction im Heftroman</span><span class="meta">with F. Jannidis · Conference “Which Market? Popular Writing between Entertainment and/or Edification” · Deutsches Literaturarchiv Marbach · 15 November 2024 · DE</span></li>
+    <li><span class="t" lang="de">Wie misst man literarischen Wandel? Digitale Analysen der Lyrik des Realismus und der Frühen Moderne</span><span class="meta">with M. Kröncke, F. Jannidis and S. Winko · Universität Hamburg · 30 November 2023 · DE</span></li>
+  </ul>
+  <h3>Workshops and symposia</h3>
+  <ul class="talks">
+    <li><span class="t" lang="de">Sex und Gewalt im deutschsprachigen Heftroman</span><span class="meta">with F. Jannidis and A. Hilger · Workshop „Der deutschsprachige Heftroman“ · Zentrum für Buchwissenschaft, LMU München · July 2023 · DE</span></li>
+    <li><span class="t" lang="de">Grenzen, Strukturen, Repräsentationen: Analyse von 20.000 Heftromanen</span><span class="meta">Workshop „Methoden quantitativer Textanalyse“ · Wissenschaftskolleg zu Berlin · November 2019 · DE</span></li>
+    <li><span class="t" lang="en">Machine Learning in Computational Literary Studies</span><span class="meta">with F. Jannidis · Workshop “Machine Learning Applications in the Social Sciences and the Humanities” · Coimbra Group, Working Group Social Sciences &amp; Humanities · University of Würzburg · October 2019 · EN</span></li>
+    <li><span class="t" lang="de">Word Embeddings: Stilometrie jenseits kontextloser Worthäufigkeiten</span><span class="meta">Early-career conference „Digitalität, Daten, Digital Humanities“ · Humboldt-Universität zu Berlin · September 2019 · DE</span></li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <h2>Teaching and workshops</h2>
+  <div class="two">
+    <div><h3>Workshops</h3><ul>
+      <li><a href="https://cesta.stanford.edu/events/workshop-local-ai-computational-literary-studies">Workshop on Local AI for Computational Literary Studies</a><span>with F. Jannidis and T. Hagen · CESTA, Stanford University · 20 February 2025</span></li>
+      <li><span lang="de">Topic Modeling mit Mallet und Python</span><span>RUB Summer School “TLDR” · Ruhr-Universität Bochum · August 2020</span></li>
+      <li>Natural Language Processing for Distant Reading<span>with A. Janco and D. Lassner · COST Action 16204 “Distant Reading for European Literary History” · Budapest 2019</span></li>
+      <li>Introduction to OCR and XML<span>with L. Burnard and C. Reul · Würzburg 2018</span></li>
+    </ul></div>
+    <div><h3>Courses</h3><ul>
+      <li>Spezielle Themen: Sentiment Analyses<span>Seminar · Summer 2027 (upcoming)</span></li>
+      <li>Forschungsmethoden in den Digital Humanities: Domain Adaptation<span>Winter 2020/21</span></li>
+      <li>Digital Humanities: Learning by Doing. Guidelines and Annotation<span>Winter 2019/20</span></li>
+      <li>Digital Humanities: Learning by Doing. Guidelines and Annotation<span>Summer 2019</span></li>
+      <li>Digital Humanities: Learning by Doing. Text Statistics<span>Winter 2018/19</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="reviewing">
+  <h2>Reviewing</h2>
+  <p class="sub">Peer review for conferences and journals in digital humanities and computational literary studies.</p>
+  <div class="two">
+    <div><h3>Conferences</h3><ul>
+      <li>Digital Humanities Conference<span>DH · ADHO</span></li>
+      <li>Jahrestagung der Digital Humanities im deutschsprachigen Raum<span>DHd</span></li>
+      <li>Conference on Computational Humanities Research<span>CHR</span></li>
+      <li>Annual Conference of Computational Literary Studies<span>JCLS conference</span></li>
+    </ul></div>
+    <div><h3>Journals</h3><ul>
+      <li>Journal of Computational Literary Studies<span>JCLS</span></li>
+      <li>Zeitschrift für digitale Geisteswissenschaften<span>ZfdG</span></li>
+    </ul></div>
+  </div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap ft">
+  <div>© ${year} Leonard Konle · no cookies · visitor counts by <a href="https://www.goatcounter.com">GoatCounter</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
+  <div class="colo" id="colo"></div>
+</div></footer>
+
+<script type="application/json" id="slider-data">${slider_data}</script>
+<script src="main.js"></script>
+</body>
+</html>

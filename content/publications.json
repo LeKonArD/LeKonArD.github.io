@@ -1,0 +1,753 @@
+[
+ {
+  "type": "inproceedings",
+  "year": 2027,
+  "lang": "en",
+  "authors": [
+   "Spielberg, Marina",
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "Semantic Upconversion of EPUBs: Text Type Classification with Open-Weight LLMs",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2027 (CHR 2027)",
+  "venue": "CHR 2027",
+  "note": "accepted"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2027,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Leinen, Peter",
+   "Du, Keli",
+   "Genêt, Philippe",
+   "Jannidis, Fotis",
+   "Schöch, Christof",
+   "Seige, Leander"
+  ],
+  "title": "The Heftroman Corpus: 437 Million Tokens of German Popular Fiction in Derived Text Format",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2027 (CHR 2027)",
+  "venue": "CHR 2027",
+  "note": "accepted"
+ },
+ {
+  "type": "phdthesis",
+  "year": 2026,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard"
+  ],
+  "title": "Towards a Computational Representation of Plot Structures in Genre Literature: Conceptualization, Evaluation and Pattern Detection",
+  "school": "Julius-Maximilians-Universität Würzburg",
+  "address": "Würzburg",
+  "venue": "PhD thesis · University of Würzburg",
+  "note": "defended July 2026, publication forthcoming"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2026,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "CophiWue at SemEval-2026 Task 4: Symbolic Narrative Profiling with Taxonomy-Guided Extraction and Contrastive Fine-Tuning",
+  "booktitle": "Proceedings of the 20th International Workshop on Semantic Evaluation (SemEval-2026)",
+  "editor": [
+   "Kochmar, Ekaterina",
+   "Ghosh, Debanjan",
+   "North, Kai",
+   "Komachi, Mamoru",
+   "Zampieri, Marcos"
+  ],
+  "publisher": "Association for Computational Linguistics",
+  "address": "San Diego, California, USA",
+  "pages": "3479–3484",
+  "doi": "10.18653/v1/2026.semeval-1.430",
+  "venue": "SemEval-2026 · San Diego · 3479–3484"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2026,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "Scene-Based Motif Repertoire Induction: A Bottom-Up Framework for Plot Analysis with LLMs",
+  "booktitle": "Digital Humanities 2026: Book of Abstracts",
+  "address": "Daejeon, South Korea",
+  "venue": "DH 2026 · Daejeon"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2026,
+  "lang": "de",
+  "authors": [
+   "Jannidis, Fotis",
+   "Genêt, Philippe",
+   "Konle, Leonard",
+   "Kupietz, Marc",
+   "Martus, Steffen",
+   "Müller-Spitzer, Carolin",
+   "Ochs, Samira"
+  ],
+  "title": "Empirische Untersuchungen zur Gegenwartsliteratur. Das Literatur-Korpus DeLiKo@DNB und erste Analysen",
+  "booktitle": "DHd 2026: Konferenzabstracts",
+  "address": "Wien",
+  "doi": "10.5281/zenodo.18696197",
+  "venue": "DHd 2026 · Vienna"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2025,
+  "lang": "de",
+  "authors": [
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Jannidis, Fotis",
+   "Winko, Simone"
+  ],
+  "title": "Möglichkeiten und Grenzen der KI-gestützten Annotation am Beispiel von Emotionen in Lyrik",
+  "booktitle": "DHd 2025: Konferenzabstracts",
+  "address": "Bielefeld",
+  "doi": "10.5281/zenodo.14943028",
+  "venue": "DHd 2025 · Bielefeld"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2025,
+  "lang": "en",
+  "authors": [
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Jannidis, Fotis",
+   "Winko, Simone"
+  ],
+  "title": "Is the Test Set Enough? Measuring Similarities of German Poetry with LLMs",
+  "booktitle": "Digital Humanities 2025: Book of Abstracts",
+  "address": "Lisbon, Portugal",
+  "venue": "DH 2025 · Lisbon"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2025,
+  "lang": "en",
+  "authors": [
+   "Henzel, Benjamin",
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Winko, Simone",
+   "Jannidis, Fotis",
+   "Weiß, Christof"
+  ],
+  "title": "Poems Set to Music: A Multimodal Analysis of Schubert’s Song Cycle Winterreise",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2025 (CHR 2025)",
+  "publisher": "Association for Computers and the Humanities",
+  "pages": "1238–1247",
+  "doi": "10.63744/yq1rsrge825k",
+  "venue": "CHR 2025 · Luxembourg · 1238–1247",
+  "series": "Anthology of Computers and the Humanities",
+  "address": "Luxembourg"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2024,
+  "lang": "en",
+  "authors": [
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Winko, Simone",
+   "Jannidis, Fotis"
+  ],
+  "title": "The Flow of Emotions. Intratextual Emotion Progression and German-Language Poetry, c. 1850–1910",
+  "booktitle": "Digital Humanities 2024: Book of Abstracts",
+  "address": "Washington, D.C., USA",
+  "venue": "DH 2024 · Washington D.C."
+ },
+ {
+  "type": "inproceedings",
+  "year": 2024,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Kröncke, Merten",
+   "Jannidis, Fotis",
+   "Winko, Simone"
+  ],
+  "title": "On the Unity of Literary Change. The Development of Emotions in German Poetry, Prose, and Drama between 1850 and 1920 as a Test Case",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2024 (CHR 2024)",
+  "series": "CEUR Workshop Proceedings",
+  "volume": "3834",
+  "address": "Aarhus, Denmark",
+  "url": "https://ceur-ws.org/Vol-3834/paper137.pdf",
+  "venue": "CHR 2024 · Aarhus"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2024,
+  "lang": "de",
+  "authors": [
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Winko, Simone",
+   "Jannidis, Fotis"
+  ],
+  "title": "Modellierung von Gattungsunterschieden. Emotionen in Lyrik, Prosa und Drama",
+  "booktitle": "DHd 2024: Konferenzabstracts",
+  "address": "Passau",
+  "doi": "10.5281/zenodo.10698336",
+  "venue": "DHd 2024 · Passau"
+ },
+ {
+  "type": "incollection",
+  "year": 2024,
+  "lang": "de",
+  "authors": [
+   "Winko, Simone",
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "Richard Dehmels Gedichte im Spektrum der Lyrik um 1900. Eine literarhistorische Untersuchung mit Verfahren der Computational Literary Studies",
+  "booktitle": "Dehmel revisited. Richard und Ida Dehmel im Kulturbetrieb um 1900",
+  "editor": [
+   "Nantke, Julia",
+   "Vogel, Carolin"
+  ],
+  "publisher": "De Gruyter",
+  "address": "Berlin",
+  "pages": "11–44",
+  "doi": "10.1515/9783111322551-002",
+  "venue": "Dehmel revisited, ed. J. Nantke and C. Vogel · De Gruyter · 11–44"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2023,
+  "lang": "en",
+  "authors": [
+   "Ehrmanntraut, Anton",
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "LLpro: A Literary Language Processing Pipeline for German Narrative Texts",
+  "booktitle": "Proceedings of the 19th Conference on Natural Language Processing (KONVENS 2023)",
+  "editor": [
+   "Georges, Munir",
+   "Herygers, Aaricia",
+   "Friedrich, Annemarie",
+   "Roth, Benjamin"
+  ],
+  "publisher": "Association for Computational Linguistics",
+  "address": "Ingolstadt, Germany",
+  "pages": "28–39",
+  "url": "https://aclanthology.org/2023.konvens-main.3/",
+  "venue": "KONVENS 2023 · Ingolstadt · 28–39"
+ },
+ {
+  "type": "article",
+  "year": 2023,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Kröncke, Merten",
+   "Winko, Simone",
+   "Jannidis, Fotis"
+  ],
+  "title": "Connecting the Dots. Variables of Literary History and Emotions in German-language Poetry",
+  "journal": "Journal of Computational Literary Studies",
+  "volume": "2",
+  "number": "1",
+  "doi": "10.48694/jcls.3604",
+  "venue": "Journal of Computational Literary Studies 2(1)"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2023,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Kröncke, Merten",
+   "Jannidis, Fotis",
+   "Winko, Simone"
+  ],
+  "title": "Factors of Literary History: The Case of German-language Poetry (1850–1920)",
+  "booktitle": "Digital Humanities 2023: Book of Abstracts",
+  "address": "Graz, Austria",
+  "doi": "10.5281/zenodo.8107594",
+  "venue": "DH 2023 · Graz"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2023,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Hilger, Agnes",
+   "Jannidis, Fotis"
+  ],
+  "title": "On Character Perception and Plot Structure of German Romance Novel",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2023 (CHR 2023)",
+  "series": "CEUR Workshop Proceedings",
+  "volume": "3558",
+  "address": "Paris, France",
+  "url": "https://ceur-ws.org/Vol-3558/paper6876.pdf",
+  "venue": "CHR 2023 · Paris"
+ },
+ {
+  "type": "incollection",
+  "year": 2023,
+  "lang": "de",
+  "authors": [
+   "Konle, Leonard",
+   "Heckl, Oana",
+   "Hilger, Agnes",
+   "Kaufmann, Lucas",
+   "Keller, Lennart",
+   "Jannidis, Fotis"
+  ],
+  "title": "Gewaltdarstellungen im Heftroman",
+  "booktitle": "Der deutschsprachige Heftroman",
+  "editor": [
+   "Haug, Christine",
+   "Jannidis, Fotis"
+  ],
+  "series": "Kodex. Jahrbuch der Internationalen Buchwissenschaftlichen Gesellschaft",
+  "volume": "11",
+  "publisher": "Harrassowitz",
+  "address": "Wiesbaden",
+  "pages": "299–324",
+  "doi": "10.13173/kodex.11.299",
+  "venue": "Kodex 11: Der deutschsprachige Heftroman, ed. C. Haug and F. Jannidis · Harrassowitz · 299–324",
+  "note": "open access"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2023,
+  "lang": "de",
+  "authors": [
+   "Konle, Leonard",
+   "Kröncke, Merten",
+   "Winko, Simone",
+   "Jannidis, Fotis"
+  ],
+  "title": "Gattungen und Emotionen in der Lyrik des Realismus und der frühen Moderne",
+  "booktitle": "DHd 2023: Konferenzabstracts",
+  "address": "Trier",
+  "doi": "10.5281/zenodo.7715402",
+  "venue": "DHd 2023 · Trier"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2023,
+  "lang": "en",
+  "authors": [
+   "Hagen, Thora",
+   "Konle, Leonard",
+   "Ketzan, Erik",
+   "Jannidis, Fotis",
+   "Witt, Andreas"
+  ],
+  "title": "Tracing the Shift to “Objectivity” in German Encyclopedias of the Long Nineteenth Century",
+  "booktitle": "Digital Humanities 2023: Book of Abstracts",
+  "address": "Graz, Austria",
+  "doi": "10.5281/zenodo.8107632",
+  "venue": "DH 2023 · Graz"
+ },
+ {
+  "type": "incollection",
+  "year": 2022,
+  "lang": "de",
+  "authors": [
+   "Jannidis, Fotis",
+   "Konle, Leonard",
+   "Martus, Steffen"
+  ],
+  "title": "Stil der Literaturwissenschaft? Vorläufige Überlegungen aus der Perspektive quantitativer Verfahren (mit einem Seitenblick auf Peter Szondi)",
+  "booktitle": "Der Stil der Literaturwissenschaft",
+  "editor": [
+   "Geulen, Eva",
+   "Haas, Claude"
+  ],
+  "series": "Sonderhefte der Zeitschrift für deutsche Philologie",
+  "volume": "140",
+  "publisher": "Erich Schmidt Verlag",
+  "address": "Berlin",
+  "pages": "155–182",
+  "doi": "10.37307/b.978-3-503-20680-3.12",
+  "venue": "Der Stil der Literaturwissenschaft, ed. E. Geulen and C. Haas · Erich Schmidt Verlag · 155–182"
+ },
+ {
+  "type": "techreport",
+  "year": 2022,
+  "lang": "de",
+  "authors": [
+   "Reiter, Nils",
+   "Konle, Leonard"
+  ],
+  "title": "Messverfahren zum Inter-Annotator-Agreement (IAA)",
+  "institution": "DARIAH-DE",
+  "series_type": "DARIAH-DE Working Papers",
+  "address": "Göttingen",
+  "doi": "10.47952/gro-publ-103",
+  "venue": "DARIAH-DE Working Papers"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2022,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "Modeling Plots of Narrative Texts as Temporal Graphs",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2022 (CHR 2022)",
+  "series": "CEUR Workshop Proceedings",
+  "volume": "3290",
+  "address": "Antwerp, Belgium",
+  "url": "https://ceur-ws.org/Vol-3290/long_paper2313.pdf",
+  "venue": "CHR 2022 · Antwerp"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2022,
+  "lang": "en",
+  "authors": [
+   "Blombach, Andreas",
+   "Evert, Stephanie",
+   "Jannidis, Fotis",
+   "Pielström, Steffen",
+   "Konle, Leonard",
+   "Proisl, Thomas"
+  ],
+  "title": "Exploring Lexical Diversities",
+  "booktitle": "Digital Humanities 2022: Book of Abstracts",
+  "address": "Tokyo, Japan",
+  "venue": "DH 2022 · Tokyo"
+ },
+ {
+  "type": "article",
+  "year": 2022,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Ehrmanntraut, Anton",
+   "Hagen, Thora",
+   "Jannidis, Fotis",
+   "Winko, Simone",
+   "Kröncke, Merten"
+  ],
+  "title": "Modeling and Measuring Short Text Similarities. On the Multi-Dimensional Differences between German Poetry of Realism and Modernism",
+  "journal": "Journal of Computational Literary Studies",
+  "volume": "1",
+  "number": "1",
+  "doi": "10.48694/jcls.116",
+  "venue": "Journal of Computational Literary Studies 1(1)"
+ },
+ {
+  "type": "incollection",
+  "year": 2022,
+  "lang": "de",
+  "authors": [
+   "Jannidis, Fotis",
+   "Martus, Steffen",
+   "Konle, Leonard",
+   "Kreutel, Jörn"
+  ],
+  "title": "Was verändert sich eigentlich? Korpusanalytisch basierte Wissenschaftsgeschichte der germanistischen Praxis am Beispiel der Deutschen Vierteljahrsschrift für Literaturwissenschaft und Geistesgeschichte",
+  "booktitle": "Digitale Literaturwissenschaft. DFG-Symposion 2017",
+  "editor": [
+   "Jannidis, Fotis"
+  ],
+  "series": "Germanistische Symposien",
+  "publisher": "J.B. Metzler",
+  "address": "Stuttgart",
+  "pages": "97–140",
+  "doi": "10.1007/978-3-476-05886-7_5",
+  "venue": "Digitale Literaturwissenschaft. DFG-Symposion 2017, ed. F. Jannidis · Metzler · 97–140"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2021,
+  "lang": "de",
+  "authors": [
+   "Kröncke, Merten",
+   "Konle, Leonard",
+   "Jannidis, Fotis",
+   "Winko, Simone"
+  ],
+  "title": "Genitivmetaphern in der Lyrik des Realismus und der frühen Moderne",
+  "booktitle": "DHd 2021: Konferenzabstracts",
+  "address": "Potsdam",
+  "doi": "10.5281/zenodo.6328069",
+  "venue": "DHd 2021 · Potsdam"
+ },
+ {
+  "type": "incollection",
+  "year": 2021,
+  "lang": "de",
+  "authors": [
+   "Konle, Leonard",
+   "Jannidis, Fotis",
+   "Martus, Steffen"
+  ],
+  "title": "Disruptionen der Literaturwissenschaft am Beispiel der DVjs. Methodische Validierung durch Simulation und Anwendung",
+  "booktitle": "Fabrikation von Erkenntnis: Experimente in den Digital Humanities",
+  "publisher": "Melusina Press",
+  "address": "Esch-sur-Alzette",
+  "doi": "10.26298/melusina.8f8w-y749-ddla",
+  "venue": "Fabrikation von Erkenntnis · Melusina Press"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2021,
+  "lang": "en",
+  "authors": [
+   "Ehrmanntraut, Anton",
+   "Hagen, Thora",
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "Type- and Token-based Word Embeddings in the Digital Humanities",
+  "booktitle": "Proceedings of the Computational Humanities Research Conference 2021 (CHR 2021)",
+  "series": "CEUR Workshop Proceedings",
+  "volume": "2989",
+  "address": "Amsterdam, The Netherlands",
+  "url": "https://ceur-ws.org/Vol-2989/long_paper35.pdf",
+  "venue": "CHR 2021 · Amsterdam"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2021,
+  "lang": "en",
+  "authors": [
+   "Zehe, Albin",
+   "Konle, Leonard",
+   "Guhr, Svenja",
+   "Dümpelmann, Lea",
+   "Gius, Evelyn",
+   "Hotho, Andreas",
+   "Jannidis, Fotis",
+   "Kaufmann, Lucas",
+   "Krug, Markus",
+   "Puppe, Frank",
+   "Reiter, Nils",
+   "Schreiber, Annekea"
+  ],
+  "title": "Shared Task on Scene Segmentation",
+  "booktitle": "Proceedings of the Shared Task on Scene Segmentation (STSS 2021) at KONVENS 2021",
+  "series": "CEUR Workshop Proceedings",
+  "volume": "3001",
+  "url": "https://ceur-ws.org/Vol-3001/paper1.pdf",
+  "venue": "KONVENS 2021",
+  "note": "equal contribution"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2021,
+  "lang": "en",
+  "authors": [
+   "Zehe, Albin",
+   "Konle, Leonard",
+   "Dümpelmann, Lea Katharina",
+   "Gius, Evelyn",
+   "Hotho, Andreas",
+   "Jannidis, Fotis",
+   "Kaufmann, Lucas",
+   "Krug, Markus",
+   "Puppe, Frank",
+   "Reiter, Nils",
+   "Schreiber, Annekea",
+   "Wiedmer, Nathalie"
+  ],
+  "title": "Detecting Scenes in Fiction: A New Segmentation Task",
+  "booktitle": "Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics",
+  "publisher": "Association for Computational Linguistics",
+  "address": "Online",
+  "pages": "3167–3177",
+  "doi": "10.18653/v1/2021.eacl-main.276",
+  "venue": "EACL 2021 · 3167–3177",
+  "note": "equal contribution"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2020,
+  "lang": "en",
+  "authors": [
+   "Konle, Leonard",
+   "Jannidis, Fotis"
+  ],
+  "title": "Domain and Task Adaptive Pretraining for Language Models",
+  "booktitle": "Proceedings of the Workshop on Computational Humanities Research (CHR 2020)",
+  "series": "CEUR Workshop Proceedings",
+  "volume": "2723",
+  "address": "Amsterdam, The Netherlands",
+  "url": "https://ceur-ws.org/Vol-2723/short33.pdf",
+  "venue": "CHR 2020 · Amsterdam"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2020,
+  "lang": "en",
+  "authors": [
+   "Jannidis, Fotis",
+   "Konle, Leonard",
+   "Leinen, Peter"
+  ],
+  "title": "Confounding Variables in Sub-Genre Classification: Instructive Problems",
+  "booktitle": "DHd 2020: Konferenzabstracts",
+  "address": "Paderborn",
+  "doi": "10.5281/zenodo.4621840",
+  "venue": "DHd 2020 · Paderborn"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2020,
+  "lang": "en",
+  "authors": [
+   "Jannidis, Fotis",
+   "Konle, Leonard"
+  ],
+  "title": "Representing Genres with Distinctive Words",
+  "booktitle": "Digital Humanities 2020: Book of Abstracts",
+  "address": "Ottawa, Canada (online)",
+  "venue": "DH 2020 · Ottawa (online)"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2019,
+  "lang": "en",
+  "authors": [
+   "Jannidis, Fotis",
+   "Konle, Leonard",
+   "Leinen, Peter"
+  ],
+  "title": "Thematic Complexity",
+  "booktitle": "Digital Humanities 2019: Book of Abstracts",
+  "address": "Utrecht, The Netherlands",
+  "doi": "10.34894/DHHKKT",
+  "venue": "DH 2019 · Utrecht"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2019,
+  "lang": "en",
+  "authors": [
+   "Jannidis, Fotis",
+   "Gius, Evelyn",
+   "Krug, Markus",
+   "Zehe, Albin",
+   "Hotho, Andreas",
+   "Puppe, Frank",
+   "Krebs, Jonathan",
+   "Reiter, Nils",
+   "Wiedmer, Nathalie",
+   "Konle, Leonard"
+  ],
+  "title": "Detection of Scenes in Fiction",
+  "booktitle": "Digital Humanities 2019: Book of Abstracts",
+  "address": "Utrecht, The Netherlands",
+  "doi": "10.34894/OOY9CE",
+  "venue": "DH 2019 · Utrecht"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2019,
+  "lang": "de",
+  "authors": [
+   "Jannidis, Fotis",
+   "Konle, Leonard",
+   "Leinen, Peter"
+  ],
+  "title": "Makroanalytische Untersuchung von Heftromanen",
+  "booktitle": "DHd 2019: Konferenzabstracts",
+  "address": "Frankfurt am Main",
+  "doi": "10.5281/zenodo.4622094",
+  "venue": "DHd 2019 · Frankfurt a. M."
+ },
+ {
+  "type": "inproceedings",
+  "year": 2019,
+  "lang": "de",
+  "authors": [
+   "Proisl, Thomas",
+   "Konle, Leonard",
+   "Evert, Stephanie",
+   "Jannidis, Fotis"
+  ],
+  "title": "Dependenzbasierte syntaktische Komplexitätsmaße",
+  "booktitle": "DHd 2019: Konferenzabstracts",
+  "address": "Frankfurt am Main",
+  "doi": "10.5281/zenodo.4622255",
+  "venue": "DHd 2019 · Frankfurt a. M."
+ },
+ {
+  "type": "mastersthesis",
+  "year": 2019,
+  "lang": "de",
+  "authors": [
+   "Konle, Leonard"
+  ],
+  "title": "Word Embeddings für literarische Texte",
+  "school": "Julius-Maximilians-Universität Würzburg",
+  "address": "Würzburg",
+  "venue": "M.A. thesis · University of Würzburg",
+  "url": "konle-ma-thesis.pdf"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2018,
+  "lang": "en",
+  "authors": [
+   "Jannidis, Fotis",
+   "Konle, Leonard",
+   "Zehe, Albin",
+   "Hotho, Andreas",
+   "Krug, Markus"
+  ],
+  "title": "Analysing Direct Speech in German Novels",
+  "booktitle": "DHd 2018: Konferenzabstracts",
+  "address": "Köln",
+  "doi": "10.5281/zenodo.4622455",
+  "venue": "DHd 2018 · Cologne"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2018,
+  "lang": "en",
+  "authors": [
+   "Krug, Markus",
+   "Tu, Ngoc Duyen Tanja",
+   "Weimer, Lukas",
+   "Reger, Isabella",
+   "Konle, Leonard",
+   "Jannidis, Fotis",
+   "Puppe, Frank"
+  ],
+  "title": "Annotation and Beyond: Using ATHEN Annotation and Text Highlighting Environment",
+  "booktitle": "DHd 2018: Konferenzabstracts",
+  "address": "Köln",
+  "doi": "10.5281/zenodo.4622465",
+  "venue": "DHd 2018 · Cologne"
+ },
+ {
+  "type": "inproceedings",
+  "year": 2018,
+  "lang": "en",
+  "authors": [
+   "Proisl, Thomas",
+   "Evert, Stephanie",
+   "Jannidis, Fotis",
+   "Schöch, Christof",
+   "Konle, Leonard",
+   "Pielström, Steffen"
+  ],
+  "title": "Delta vs. N-Gram Tracing: Evaluating the Robustness of Authorship Attribution Methods",
+  "booktitle": "Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)",
+  "publisher": "European Language Resources Association (ELRA)",
+  "address": "Miyazaki, Japan",
+  "url": "http://www.lrec-conf.org/proceedings/lrec2018/pdf/835.pdf",
+  "venue": "LREC 2018 · Miyazaki"
+ }
+]

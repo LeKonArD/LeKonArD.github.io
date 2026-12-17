@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonard Konle · Computational Literary Studies</title>
+<meta name="description" content="Leonard Konle is a postdoctoral researcher in computational literary studies, working on language models, plot and emotion analysis of German literature, poetry and popular fiction.">
+<link rel="canonical" href="https://lekonard.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Leonard Konle · Computational Literary Studies">
+<meta property="og:description" content="Postdoc in Computational Literary Studies: language models, plot and emotion analysis of German literature.">
+<meta property="og:url" content="https://lekonard.github.io/">
+<meta property="og:image" content="https://lekonard.github.io/konle.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Leonard Konle", "jobTitle": "Postdoctoral Researcher in Computational Literary Studies", "url": "https://lekonard.github.io/", "image": "https://lekonard.github.io/konle.jpg", "alumniOf": "University of Würzburg", "knowsAbout": ["Computational Literary Studies", "Digital Humanities", "Natural Language Processing", "German literature", "Large language models"], "sameAs": ["https://scholar.google.com/citations?user=JbLlt5IAAAAJ", "https://orcid.org/0000-0001-5833-0414", "https://github.com/LeKonArD"]}</script>
+<script data-goatcounter="https://konle.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<nav class="data" aria-label="Sections">
+  <b>Leonard Konle</b>
+  <div><a href="#about">about</a><a href="#research">complexity</a><a href="#projects">projects</a><a href="#publications">publications</a><a href="#talks">talks</a><a href="#teaching">teaching</a><a href="#reviewing">reviewing</a></div>
+</nav>
+<header>
+  <div>
+    <h1>Leonard Konle</h1>
+    <div class="role">Postdoc in Computational Literary Studies</div>
+    <div class="links data">
+      <a href="https://scholar.google.com/citations?hl=de&amp;user=JbLlt5IAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0001-5833-0414">ORCID</a><a href="https://github.com/LeKonArD">GitHub</a><a href="mailto:leonardkonle@gmail.com">leonardkonle@gmail.com</a>
+    </div>
+  </div>
+  <img src="konle.jpg" alt="Portrait of Leonard Konle" width="170" height="170">
+</header>
+</div></div>
+
+<main>
+<div class="wrap">
+<section id="about">
+  <div class="ctrl" role="group" aria-label="Annotation layers">
+    <span>Annotate this text:</span>
+    <button aria-pressed="false" data-c="en">entities</button>
+    <button aria-pressed="false" data-c="sp">speech</button>
+  </div>
+  <div class="bio" id="bio">
+    <p class="txt">I am a postdoc at the <span class="e" data-t="ORG">Chair of Computational Philology</span> at the <span class="e" data-t="ORG">University of Würzburg</span>. My doctoral thesis, defended in <span class="e" data-t="DATE">July 2026</span>, proposes a computational representation of plot structures in genre literature.</p>
+    <p class="txt">My research has three areas. The first is narrative structure: scene segmentation, character presence, subplots and temporal order, and the induction of motif repertoires for genres such as <span class="e" data-t="GENRE">romance</span> and <span class="e" data-t="GENRE">science fiction</span>, studied mainly on <span class="e" data-t="GENRE">Heftromane</span>. The second is the literary history of <span class="e" data-t="LANG">German</span> poetry between <span class="e" data-t="PERIOD">Realism</span> and <span class="e" data-t="PERIOD">Modernism</span>, with <span class="e" data-t="PER">Simone Winko</span>, <span class="e" data-t="PER">Merten Kröncke</span> and <span class="e" data-t="PER">Fotis Jannidis</span>: text similarity, emotion annotation and Bayesian models of the factors of literary change between <span class="e" data-t="DATE">1850 and 1920</span>. The third is resources and methods: <span class="e" data-t="SOFTWARE">LLpro</span>, a processing pipeline for literary <span class="e" data-t="LANG">German</span>, the Heftroman corpus of 437 million tokens, domain-adapted language models, and evaluations of large language models as annotators.</p>
+    <p class="txt">The question I am currently most interested in: <span class="q">“How can reading, abstraction and comparison be delegated to language models, and how can their results be validated?”</span></p>
+  </div>
+</section>
+</div>
+
+<div class="band" data-step="0"><div class="wrap">
+<section id="research">
+  <h2>Text complexity</h2>
+  <p class="sub">One text, five ways a computer can read it. Drag the slider; the metrics are computed from the representation you see.</p>
+  <div class="reg">
+    <div>
+      <div class="slider">
+        <input id="lvl" type="range" min="0" max="4" step="1" value="0" aria-label="Representation of the text">
+        <div class="ticks" id="ticks"></div>
+      </div>
+      <p id="vnote"></p>
+      <p id="stmt">I am also interested in the complexity of literary texts. Complexity is understood as a property of the text, not of the reader: the number of its elements and of the relations between them. It has to be measured separately for vocabulary, syntax, themes and narrative structure. Type-token ratio and sentence length, the metrics shown with this text, are the simplest measures; others draw on dependency syntax or on plot models with subplots and temporal order.</p>
+    </div>
+    <div class="metrics" id="metrics"></div>
+  </div>
+</section>
+</div></div>
+
+<div class="wrap">
+<section id="projects">
+  <h2>Projects</h2>
+  <ul class="talks projects">
+    <li><div class="logo"></div><div>
+      <span class="t" lang="de">Medium – Ware – Werk: Der deutsche Heftroman von 1913 bis zur Gegenwart</span><span class="meta">DFG Research Unit FOR 5805 · since 2026</span>
+      <ul>
+        <li><span class="t" lang="de">Teilprojekt 4: Handlungsmuster im Heftroman. Ereignisbasierte Plotanalysen von Science Fiction und erotischen Liebesromanen</span><span class="meta">since 2026</span></li>
+      </ul>
+    </div></li>
+    <li><div class="logo"></div><div>
+      <a class="t" lang="de" href="https://www.informatik.uni-wuerzburg.de/datascience/projects/nlp/litbert/">BERT mit Figur: Um Wissensgraphen angereicherte neuronale Sprachmodelle zur Analyse der Darstellung literarischer Figuren (LitBERT)</a><span class="meta">DFG · with the Data Science Chair, University of Würzburg · <a href="https://gepris.dfg.de/project/529659926">GEPRIS</a> · since 2025</span>
+    </div></li>
+    <li><div class="logo"><img src="logos/textplus.svg" alt="" width="48" height="48" loading="lazy"></div><div>
+      <a class="t" lang="de" href="https://text-plus.org/ueber-uns/arbeitsbereiche/collections/">Text+: Text- und sprachbasierte Forschungsdaten nutzen und erhalten</a><span class="meta">National Research Data Infrastructure (NFDI) · Task Area Collections · 2023–2026</span>
+    </div></li>
+    <li><div class="logo"><img src="logos/spp-cls.svg" alt="" width="128" height="27" loading="lazy"></div><div>
+      <a class="t" lang="en" href="https://dfg-spp-cls.github.io/">Computational Literary Studies</a><span class="meta">DFG Priority Programme SPP 2207 · 2020–2026</span>
+      <ul>
+        <li><a class="t" lang="en" href="https://dfg-spp-cls.github.io/projects_en/2020/01/24/TP-Literary_Change/">Literary Change: German Poetry between Realism and Early Modernism and Its Relation to Literary, Cultural and Social Developments</a><span class="meta">2023–2026</span></li>
+        <li><a class="t" lang="en" href="https://www.germanistik.uni-wuerzburg.de/en/lehrstuehle/computerphilologie/forschung/projekte/modern-poetry/">The Beginnings of Modern Poetry: Modeling Literary History with Text Similarities</a><span class="meta">2020–2023</span></li>
+      </ul>
+    </div></li>
+    <li><div class="logo"><img src="logos/kallimachos.png" alt="" width="128" height="51" loading="lazy"></div><div>
+      <a class="t" lang="de" href="https://kallimachos.de/Projektbeschreibung">Kallimachos: Zentrum für digitale Edition und quantitative Analyse</a><span class="meta">BMBF e-Humanities · University of Würzburg · 2017–2020</span>
+    </div></li>
+  </ul>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="allbib"><a href="publications.bib" download>download all as BibTeX</a></p>
+  <div id="pubs">
+<div class="year"><div class="y">2027</div><div>
+<div class="pub" id="spielberg2027semantic"><div class="t" lang="en">Semantic Upconversion of EPUBs: Text Type Classification with Open-Weight LLMs</div><div class="a">M. Spielberg, <b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">CHR 2027</span><span class="nt">accepted</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{spielberg2027semantic,
+  author    = {Spielberg, Marina and Konle, Leonard and Jannidis, Fotis},
+  title     = {{Semantic Upconversion of EPUBs: Text Type Classification with Open-Weight LLMs}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2027 (CHR 2027)},
+  year      = {2027}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2027heftroman"><div class="t" lang="en">The Heftroman Corpus: 437 Million Tokens of German Popular Fiction in Derived Text Format</div><div class="a"><b>L. Konle</b>, P. Leinen, K. Du, P. Genêt, F. Jannidis, C. Schöch, L. Seige</div><div class="meta"><span class="v">CHR 2027</span><span class="nt">accepted</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2027heftroman,
+  author    = {Konle, Leonard and Leinen, Peter and Du, Keli and Genêt, Philippe and Jannidis, Fotis and Schöch, Christof and Seige, Leander},
+  title     = {{The Heftroman Corpus: 437 Million Tokens of German Popular Fiction in Derived Text Format}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2027 (CHR 2027)},
+  year      = {2027}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2026</div><div>
+<div class="pub" id="konle2026towards"><div class="t" lang="en">Towards a Computational Representation of Plot Structures in Genre Literature: Conceptualization, Evaluation and Pattern Detection</div><div class="a"><b>L. Konle</b></div><div class="meta"><span class="v">PhD thesis · University of Würzburg</span><span class="nt">defended July 2026, publication forthcoming</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@phdthesis{konle2026towards,
+  author    = {Konle, Leonard},
+  title     = {{Towards a Computational Representation of Plot Structures in Genre Literature: Conceptualization, Evaluation and Pattern Detection}},
+  school    = {Julius-Maximilians-Universität Würzburg},
+  address   = {Würzburg},
+  year      = {2026}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2026cophiwue"><div class="t" lang="en">CophiWue at SemEval-2026 Task 4: Symbolic Narrative Profiling with Taxonomy-Guided Extraction and Contrastive Fine-Tuning</div><div class="a"><b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">SemEval-2026 · San Diego · 3479–3484</span><a href="https://doi.org/10.18653/v1/2026.semeval-1.430">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2026cophiwue,
+  author    = {Konle, Leonard and Jannidis, Fotis},
+  title     = {{CophiWue at SemEval-2026 Task 4: Symbolic Narrative Profiling with Taxonomy-Guided Extraction and Contrastive Fine-Tuning}},
+  booktitle = {Proceedings of the 20th International Workshop on Semantic Evaluation (SemEval-2026)},
+  editor    = {Kochmar, Ekaterina and Ghosh, Debanjan and North, Kai and Komachi, Mamoru and Zampieri, Marcos},
+  pages     = {3479--3484},
+  publisher = {Association for Computational Linguistics},
+  address   = {San Diego, California, USA},
+  year      = {2026},
+  doi       = {10.18653/v1/2026.semeval-1.430}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2026scenebased"><div class="t" lang="en">Scene-Based Motif Repertoire Induction: A Bottom-Up Framework for Plot Analysis with LLMs</div><div class="a"><b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">DH 2026 · Daejeon</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2026scenebased,
+  author    = {Konle, Leonard and Jannidis, Fotis},
+  title     = {{Scene-Based Motif Repertoire Induction: A Bottom-Up Framework for Plot Analysis with LLMs}},
+  booktitle = {Digital Humanities 2026: Book of Abstracts},
+  address   = {Daejeon, South Korea},
+  year      = {2026}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="jannidis2026empirische"><div class="t" lang="de">Empirische Untersuchungen zur Gegenwartsliteratur. Das Literatur-Korpus DeLiKo@DNB und erste Analysen</div><div class="a">F. Jannidis, P. Genêt, <b>L. Konle</b>, M. Kupietz, S. Martus, C. Müller-Spitzer, S. Ochs</div><div class="meta"><span class="v">DHd 2026 · Vienna</span><a href="https://doi.org/10.5281/zenodo.18696197">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2026empirische,
+  author    = {Jannidis, Fotis and Genêt, Philippe and Konle, Leonard and Kupietz, Marc and Martus, Steffen and Müller-Spitzer, Carolin and Ochs, Samira},
+  title     = {{Empirische Untersuchungen zur Gegenwartsliteratur. Das Literatur-Korpus DeLiKo@DNB und erste Analysen}},
+  booktitle = {DHd 2026: Konferenzabstracts},
+  address   = {Wien},
+  year      = {2026},
+  doi       = {10.5281/zenodo.18696197}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2025</div><div>
+<div class="pub" id="kroncke2025moglichkeiten"><div class="t" lang="de">Möglichkeiten und Grenzen der KI-gestützten Annotation am Beispiel von Emotionen in Lyrik</div><div class="a">M. Kröncke, <b>L. Konle</b>, F. Jannidis, S. Winko</div><div class="meta"><span class="v">DHd 2025 · Bielefeld</span><a href="https://doi.org/10.5281/zenodo.14943028">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{kroncke2025moglichkeiten,
+  author    = {Kröncke, Merten and Konle, Leonard and Jannidis, Fotis and Winko, Simone},
+  title     = {{Möglichkeiten und Grenzen der KI-gestützten Annotation am Beispiel von Emotionen in Lyrik}},
+  booktitle = {DHd 2025: Konferenzabstracts},
+  address   = {Bielefeld},
+  year      = {2025},
+  doi       = {10.5281/zenodo.14943028}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="kroncke2025test"><div class="t" lang="en">Is the Test Set Enough? Measuring Similarities of German Poetry with LLMs</div><div class="a">M. Kröncke, <b>L. Konle</b>, F. Jannidis, S. Winko</div><div class="meta"><span class="v">DH 2025 · Lisbon</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{kroncke2025test,
+  author    = {Kröncke, Merten and Konle, Leonard and Jannidis, Fotis and Winko, Simone},
+  title     = {{Is the Test Set Enough? Measuring Similarities of German Poetry with LLMs}},
+  booktitle = {Digital Humanities 2025: Book of Abstracts},
+  address   = {Lisbon, Portugal},
+  year      = {2025}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="henzel2025poems"><div class="t" lang="en">Poems Set to Music: A Multimodal Analysis of Schubert’s Song Cycle Winterreise</div><div class="a">B. Henzel, M. Kröncke, <b>L. Konle</b>, S. Winko, F. Jannidis, C. Weiß</div><div class="meta"><span class="v">CHR 2025 · Luxembourg · 1238–1247</span><a href="https://doi.org/10.63744/yq1rsrge825k">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{henzel2025poems,
+  author    = {Henzel, Benjamin and Kröncke, Merten and Konle, Leonard and Winko, Simone and Jannidis, Fotis and Weiß, Christof},
+  title     = {{Poems Set to Music: A Multimodal Analysis of Schubert’s Song Cycle Winterreise}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2025 (CHR 2025)},
+  series    = {Anthology of Computers and the Humanities},
+  pages     = {1238--1247},
+  publisher = {Association for Computers and the Humanities},
+  address   = {Luxembourg},
+  year      = {2025},
+  doi       = {10.63744/yq1rsrge825k}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2024</div><div>
+<div class="pub" id="kroncke2024flow"><div class="t" lang="en">The Flow of Emotions. Intratextual Emotion Progression and German-Language Poetry, c. 1850–1910</div><div class="a">M. Kröncke, <b>L. Konle</b>, S. Winko, F. Jannidis</div><div class="meta"><span class="v">DH 2024 · Washington D.C.</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{kroncke2024flow,
+  author    = {Kröncke, Merten and Konle, Leonard and Winko, Simone and Jannidis, Fotis},
+  title     = {{The Flow of Emotions. Intratextual Emotion Progression and German-Language Poetry, c. 1850--1910}},
+  booktitle = {Digital Humanities 2024: Book of Abstracts},
+  address   = {Washington, D.C., USA},
+  year      = {2024}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2024unity"><div class="t" lang="en">On the Unity of Literary Change. The Development of Emotions in German Poetry, Prose, and Drama between 1850 and 1920 as a Test Case</div><div class="a"><b>L. Konle</b>, M. Kröncke, F. Jannidis, S. Winko</div><div class="meta"><span class="v">CHR 2024 · Aarhus</span><a href="https://ceur-ws.org/Vol-3834/paper137.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2024unity,
+  author    = {Konle, Leonard and Kröncke, Merten and Jannidis, Fotis and Winko, Simone},
+  title     = {{On the Unity of Literary Change. The Development of Emotions in German Poetry, Prose, and Drama between 1850 and 1920 as a Test Case}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2024 (CHR 2024)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {3834},
+  address   = {Aarhus, Denmark},
+  year      = {2024},
+  url       = {https://ceur-ws.org/Vol-3834/paper137.pdf}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="kroncke2024modellierung"><div class="t" lang="de">Modellierung von Gattungsunterschieden. Emotionen in Lyrik, Prosa und Drama</div><div class="a">M. Kröncke, <b>L. Konle</b>, S. Winko, F. Jannidis</div><div class="meta"><span class="v">DHd 2024 · Passau</span><a href="https://doi.org/10.5281/zenodo.10698336">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{kroncke2024modellierung,
+  author    = {Kröncke, Merten and Konle, Leonard and Winko, Simone and Jannidis, Fotis},
+  title     = {{Modellierung von Gattungsunterschieden. Emotionen in Lyrik, Prosa und Drama}},
+  booktitle = {DHd 2024: Konferenzabstracts},
+  address   = {Passau},
+  year      = {2024},
+  doi       = {10.5281/zenodo.10698336}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="winko2024richard"><div class="t" lang="de">Richard Dehmels Gedichte im Spektrum der Lyrik um 1900. Eine literarhistorische Untersuchung mit Verfahren der Computational Literary Studies</div><div class="a">S. Winko, M. Kröncke, <b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">Dehmel revisited, ed. J. Nantke and C. Vogel · De Gruyter · 11–44</span><a href="https://doi.org/10.1515/9783111322551-002">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@incollection{winko2024richard,
+  author    = {Winko, Simone and Kröncke, Merten and Konle, Leonard and Jannidis, Fotis},
+  title     = {{Richard Dehmels Gedichte im Spektrum der Lyrik um 1900. Eine literarhistorische Untersuchung mit Verfahren der Computational Literary Studies}},
+  booktitle = {Dehmel revisited. Richard und Ida Dehmel im Kulturbetrieb um 1900},
+  editor    = {Nantke, Julia and Vogel, Carolin},
+  pages     = {11--44},
+  publisher = {De Gruyter},
+  address   = {Berlin},
+  year      = {2024},
+  doi       = {10.1515/9783111322551-002}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2023</div><div>
+<div class="pub" id="ehrmanntraut2023llpro"><div class="t" lang="en">LLpro: A Literary Language Processing Pipeline for German Narrative Texts</div><div class="a">A. Ehrmanntraut, <b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">KONVENS 2023 · Ingolstadt · 28–39</span><a href="https://aclanthology.org/2023.konvens-main.3/">link</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{ehrmanntraut2023llpro,
+  author    = {Ehrmanntraut, Anton and Konle, Leonard and Jannidis, Fotis},
+  title     = {{LLpro: A Literary Language Processing Pipeline for German Narrative Texts}},
+  booktitle = {Proceedings of the 19th Conference on Natural Language Processing (KONVENS 2023)},
+  editor    = {Georges, Munir and Herygers, Aaricia and Friedrich, Annemarie and Roth, Benjamin},
+  pages     = {28--39},
+  publisher = {Association for Computational Linguistics},
+  address   = {Ingolstadt, Germany},
+  year      = {2023},
+  url       = {https://aclanthology.org/2023.konvens-main.3/}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2023connecting"><div class="t" lang="en">Connecting the Dots. Variables of Literary History and Emotions in German-language Poetry</div><div class="a"><b>L. Konle</b>, M. Kröncke, S. Winko, F. Jannidis</div><div class="meta"><span class="v">Journal of Computational Literary Studies 2(1)</span><a href="https://doi.org/10.48694/jcls.3604">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@article{konle2023connecting,
+  author    = {Konle, Leonard and Kröncke, Merten and Winko, Simone and Jannidis, Fotis},
+  title     = {{Connecting the Dots. Variables of Literary History and Emotions in German-language Poetry}},
+  journal   = {Journal of Computational Literary Studies},
+  volume    = {2},
+  number    = {1},
+  year      = {2023},
+  doi       = {10.48694/jcls.3604}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2023factors"><div class="t" lang="en">Factors of Literary History: The Case of German-language Poetry (1850–1920)</div><div class="a"><b>L. Konle</b>, M. Kröncke, F. Jannidis, S. Winko</div><div class="meta"><span class="v">DH 2023 · Graz</span><a href="https://doi.org/10.5281/zenodo.8107594">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2023factors,
+  author    = {Konle, Leonard and Kröncke, Merten and Jannidis, Fotis and Winko, Simone},
+  title     = {{Factors of Literary History: The Case of German-language Poetry (1850--1920)}},
+  booktitle = {Digital Humanities 2023: Book of Abstracts},
+  address   = {Graz, Austria},
+  year      = {2023},
+  doi       = {10.5281/zenodo.8107594}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2023character"><div class="t" lang="en">On Character Perception and Plot Structure of German Romance Novel</div><div class="a"><b>L. Konle</b>, A. Hilger, F. Jannidis</div><div class="meta"><span class="v">CHR 2023 · Paris</span><a href="https://ceur-ws.org/Vol-3558/paper6876.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2023character,
+  author    = {Konle, Leonard and Hilger, Agnes and Jannidis, Fotis},
+  title     = {{On Character Perception and Plot Structure of German Romance Novel}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2023 (CHR 2023)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {3558},
+  address   = {Paris, France},
+  year      = {2023},
+  url       = {https://ceur-ws.org/Vol-3558/paper6876.pdf}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2023gewaltdarstellungen"><div class="t" lang="de">Gewaltdarstellungen im Heftroman</div><div class="a"><b>L. Konle</b>, O. Heckl, A. Hilger, L. Kaufmann, L. Keller, F. Jannidis</div><div class="meta"><span class="v">Kodex 11: Der deutschsprachige Heftroman, ed. C. Haug and F. Jannidis · Harrassowitz · 299–324</span><span class="nt">open access</span><a href="https://doi.org/10.13173/kodex.11.299">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@incollection{konle2023gewaltdarstellungen,
+  author    = {Konle, Leonard and Heckl, Oana and Hilger, Agnes and Kaufmann, Lucas and Keller, Lennart and Jannidis, Fotis},
+  title     = {{Gewaltdarstellungen im Heftroman}},
+  booktitle = {Der deutschsprachige Heftroman},
+  editor    = {Haug, Christine and Jannidis, Fotis},
+  series    = {Kodex. Jahrbuch der Internationalen Buchwissenschaftlichen Gesellschaft},
+  volume    = {11},
+  pages     = {299--324},
+  publisher = {Harrassowitz},
+  address   = {Wiesbaden},
+  year      = {2023},
+  doi       = {10.13173/kodex.11.299}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2023gattungen"><div class="t" lang="de">Gattungen und Emotionen in der Lyrik des Realismus und der frühen Moderne</div><div class="a"><b>L. Konle</b>, M. Kröncke, S. Winko, F. Jannidis</div><div class="meta"><span class="v">DHd 2023 · Trier</span><a href="https://doi.org/10.5281/zenodo.7715402">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2023gattungen,
+  author    = {Konle, Leonard and Kröncke, Merten and Winko, Simone and Jannidis, Fotis},
+  title     = {{Gattungen und Emotionen in der Lyrik des Realismus und der frühen Moderne}},
+  booktitle = {DHd 2023: Konferenzabstracts},
+  address   = {Trier},
+  year      = {2023},
+  doi       = {10.5281/zenodo.7715402}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="hagen2023tracing"><div class="t" lang="en">Tracing the Shift to “Objectivity” in German Encyclopedias of the Long Nineteenth Century</div><div class="a">T. Hagen, <b>L. Konle</b>, E. Ketzan, F. Jannidis, A. Witt</div><div class="meta"><span class="v">DH 2023 · Graz</span><a href="https://doi.org/10.5281/zenodo.8107632">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{hagen2023tracing,
+  author    = {Hagen, Thora and Konle, Leonard and Ketzan, Erik and Jannidis, Fotis and Witt, Andreas},
+  title     = {{Tracing the Shift to “Objectivity” in German Encyclopedias of the Long Nineteenth Century}},
+  booktitle = {Digital Humanities 2023: Book of Abstracts},
+  address   = {Graz, Austria},
+  year      = {2023},
+  doi       = {10.5281/zenodo.8107632}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2022</div><div>
+<div class="pub" id="jannidis2022stil"><div class="t" lang="de">Stil der Literaturwissenschaft? Vorläufige Überlegungen aus der Perspektive quantitativer Verfahren (mit einem Seitenblick auf Peter Szondi)</div><div class="a">F. Jannidis, <b>L. Konle</b>, S. Martus</div><div class="meta"><span class="v">Der Stil der Literaturwissenschaft, ed. E. Geulen and C. Haas · Erich Schmidt Verlag · 155–182</span><a href="https://doi.org/10.37307/b.978-3-503-20680-3.12">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@incollection{jannidis2022stil,
+  author    = {Jannidis, Fotis and Konle, Leonard and Martus, Steffen},
+  title     = {{Stil der Literaturwissenschaft? Vorläufige Überlegungen aus der Perspektive quantitativer Verfahren (mit einem Seitenblick auf Peter Szondi)}},
+  booktitle = {Der Stil der Literaturwissenschaft},
+  editor    = {Geulen, Eva and Haas, Claude},
+  series    = {Sonderhefte der Zeitschrift für deutsche Philologie},
+  volume    = {140},
+  pages     = {155--182},
+  publisher = {Erich Schmidt Verlag},
+  address   = {Berlin},
+  year      = {2022},
+  doi       = {10.37307/b.978-3-503-20680-3.12}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="reiter2022messverfahren"><div class="t" lang="de">Messverfahren zum Inter-Annotator-Agreement (IAA)</div><div class="a">N. Reiter, <b>L. Konle</b></div><div class="meta"><span class="v">DARIAH-DE Working Papers</span><a href="https://doi.org/10.47952/gro-publ-103">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@techreport{reiter2022messverfahren,
+  author    = {Reiter, Nils and Konle, Leonard},
+  title     = {{Messverfahren zum Inter-Annotator-Agreement (IAA)}},
+  institution = {DARIAH-DE},
+  type      = {DARIAH-DE Working Papers},
+  address   = {Göttingen},
+  year      = {2022},
+  doi       = {10.47952/gro-publ-103}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2022modeling"><div class="t" lang="en">Modeling Plots of Narrative Texts as Temporal Graphs</div><div class="a"><b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">CHR 2022 · Antwerp</span><a href="https://ceur-ws.org/Vol-3290/long_paper2313.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2022modeling,
+  author    = {Konle, Leonard and Jannidis, Fotis},
+  title     = {{Modeling Plots of Narrative Texts as Temporal Graphs}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2022 (CHR 2022)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {3290},
+  address   = {Antwerp, Belgium},
+  year      = {2022},
+  url       = {https://ceur-ws.org/Vol-3290/long_paper2313.pdf}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="blombach2022exploring"><div class="t" lang="en">Exploring Lexical Diversities</div><div class="a">A. Blombach, S. Evert, F. Jannidis, S. Pielström, <b>L. Konle</b>, T. Proisl</div><div class="meta"><span class="v">DH 2022 · Tokyo</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{blombach2022exploring,
+  author    = {Blombach, Andreas and Evert, Stephanie and Jannidis, Fotis and Pielström, Steffen and Konle, Leonard and Proisl, Thomas},
+  title     = {{Exploring Lexical Diversities}},
+  booktitle = {Digital Humanities 2022: Book of Abstracts},
+  address   = {Tokyo, Japan},
+  year      = {2022}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2022modelingx"><div class="t" lang="en">Modeling and Measuring Short Text Similarities. On the Multi-Dimensional Differences between German Poetry of Realism and Modernism</div><div class="a"><b>L. Konle</b>, A. Ehrmanntraut, T. Hagen, F. Jannidis, S. Winko, M. Kröncke</div><div class="meta"><span class="v">Journal of Computational Literary Studies 1(1)</span><a href="https://doi.org/10.48694/jcls.116">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@article{konle2022modelingx,
+  author    = {Konle, Leonard and Ehrmanntraut, Anton and Hagen, Thora and Jannidis, Fotis and Winko, Simone and Kröncke, Merten},
+  title     = {{Modeling and Measuring Short Text Similarities. On the Multi-Dimensional Differences between German Poetry of Realism and Modernism}},
+  journal   = {Journal of Computational Literary Studies},
+  volume    = {1},
+  number    = {1},
+  year      = {2022},
+  doi       = {10.48694/jcls.116}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="jannidis2022was"><div class="t" lang="de">Was verändert sich eigentlich? Korpusanalytisch basierte Wissenschaftsgeschichte der germanistischen Praxis am Beispiel der Deutschen Vierteljahrsschrift für Literaturwissenschaft und Geistesgeschichte</div><div class="a">F. Jannidis, S. Martus, <b>L. Konle</b>, J. Kreutel</div><div class="meta"><span class="v">Digitale Literaturwissenschaft. DFG-Symposion 2017, ed. F. Jannidis · Metzler · 97–140</span><a href="https://doi.org/10.1007/978-3-476-05886-7_5">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@incollection{jannidis2022was,
+  author    = {Jannidis, Fotis and Martus, Steffen and Konle, Leonard and Kreutel, Jörn},
+  title     = {{Was verändert sich eigentlich? Korpusanalytisch basierte Wissenschaftsgeschichte der germanistischen Praxis am Beispiel der Deutschen Vierteljahrsschrift für Literaturwissenschaft und Geistesgeschichte}},
+  booktitle = {Digitale Literaturwissenschaft. DFG-Symposion 2017},
+  editor    = {Jannidis, Fotis},
+  series    = {Germanistische Symposien},
+  pages     = {97--140},
+  publisher = {J.B. Metzler},
+  address   = {Stuttgart},
+  year      = {2022},
+  doi       = {10.1007/978-3-476-05886-7_5}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2021</div><div>
+<div class="pub" id="kroncke2021genitivmetaphern"><div class="t" lang="de">Genitivmetaphern in der Lyrik des Realismus und der frühen Moderne</div><div class="a">M. Kröncke, <b>L. Konle</b>, F. Jannidis, S. Winko</div><div class="meta"><span class="v">DHd 2021 · Potsdam</span><a href="https://doi.org/10.5281/zenodo.6328069">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{kroncke2021genitivmetaphern,
+  author    = {Kröncke, Merten and Konle, Leonard and Jannidis, Fotis and Winko, Simone},
+  title     = {{Genitivmetaphern in der Lyrik des Realismus und der frühen Moderne}},
+  booktitle = {DHd 2021: Konferenzabstracts},
+  address   = {Potsdam},
+  year      = {2021},
+  doi       = {10.5281/zenodo.6328069}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2021disruptionen"><div class="t" lang="de">Disruptionen der Literaturwissenschaft am Beispiel der DVjs. Methodische Validierung durch Simulation und Anwendung</div><div class="a"><b>L. Konle</b>, F. Jannidis, S. Martus</div><div class="meta"><span class="v">Fabrikation von Erkenntnis · Melusina Press</span><a href="https://doi.org/10.26298/melusina.8f8w-y749-ddla">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@incollection{konle2021disruptionen,
+  author    = {Konle, Leonard and Jannidis, Fotis and Martus, Steffen},
+  title     = {{Disruptionen der Literaturwissenschaft am Beispiel der DVjs. Methodische Validierung durch Simulation und Anwendung}},
+  booktitle = {Fabrikation von Erkenntnis: Experimente in den Digital Humanities},
+  publisher = {Melusina Press},
+  address   = {Esch-sur-Alzette},
+  year      = {2021},
+  doi       = {10.26298/melusina.8f8w-y749-ddla}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="ehrmanntraut2021type"><div class="t" lang="en">Type- and Token-based Word Embeddings in the Digital Humanities</div><div class="a">A. Ehrmanntraut, T. Hagen, <b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">CHR 2021 · Amsterdam</span><a href="https://ceur-ws.org/Vol-2989/long_paper35.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{ehrmanntraut2021type,
+  author    = {Ehrmanntraut, Anton and Hagen, Thora and Konle, Leonard and Jannidis, Fotis},
+  title     = {{Type- and Token-based Word Embeddings in the Digital Humanities}},
+  booktitle = {Proceedings of the Computational Humanities Research Conference 2021 (CHR 2021)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {2989},
+  address   = {Amsterdam, The Netherlands},
+  year      = {2021},
+  url       = {https://ceur-ws.org/Vol-2989/long_paper35.pdf}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="zehe2021shared"><div class="t" lang="en">Shared Task on Scene Segmentation</div><div class="a">A. Zehe, <b>L. Konle</b>, S. Guhr, L. Dümpelmann, E. Gius, A. Hotho, F. Jannidis, L. Kaufmann, M. Krug, F. Puppe, N. Reiter, A. Schreiber</div><div class="meta"><span class="v">KONVENS 2021</span><span class="nt">equal contribution</span><a href="https://ceur-ws.org/Vol-3001/paper1.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{zehe2021shared,
+  author    = {Zehe, Albin and Konle, Leonard and Guhr, Svenja and Dümpelmann, Lea and Gius, Evelyn and Hotho, Andreas and Jannidis, Fotis and Kaufmann, Lucas and Krug, Markus and Puppe, Frank and Reiter, Nils and Schreiber, Annekea},
+  title     = {{Shared Task on Scene Segmentation}},
+  booktitle = {Proceedings of the Shared Task on Scene Segmentation (STSS 2021) at KONVENS 2021},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {3001},
+  year      = {2021},
+  url       = {https://ceur-ws.org/Vol-3001/paper1.pdf}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="zehe2021detecting"><div class="t" lang="en">Detecting Scenes in Fiction: A New Segmentation Task</div><div class="a">A. Zehe, <b>L. Konle</b>, L. K. Dümpelmann, E. Gius, A. Hotho, F. Jannidis, L. Kaufmann, M. Krug, F. Puppe, N. Reiter, A. Schreiber, N. Wiedmer</div><div class="meta"><span class="v">EACL 2021 · 3167–3177</span><span class="nt">equal contribution</span><a href="https://doi.org/10.18653/v1/2021.eacl-main.276">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{zehe2021detecting,
+  author    = {Zehe, Albin and Konle, Leonard and Dümpelmann, Lea Katharina and Gius, Evelyn and Hotho, Andreas and Jannidis, Fotis and Kaufmann, Lucas and Krug, Markus and Puppe, Frank and Reiter, Nils and Schreiber, Annekea and Wiedmer, Nathalie},
+  title     = {{Detecting Scenes in Fiction: A New Segmentation Task}},
+  booktitle = {Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics},
+  pages     = {3167--3177},
+  publisher = {Association for Computational Linguistics},
+  address   = {Online},
+  year      = {2021},
+  doi       = {10.18653/v1/2021.eacl-main.276}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2020</div><div>
+<div class="pub" id="konle2020domain"><div class="t" lang="en">Domain and Task Adaptive Pretraining for Language Models</div><div class="a"><b>L. Konle</b>, F. Jannidis</div><div class="meta"><span class="v">CHR 2020 · Amsterdam</span><a href="https://ceur-ws.org/Vol-2723/short33.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{konle2020domain,
+  author    = {Konle, Leonard and Jannidis, Fotis},
+  title     = {{Domain and Task Adaptive Pretraining for Language Models}},
+  booktitle = {Proceedings of the Workshop on Computational Humanities Research (CHR 2020)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {2723},
+  address   = {Amsterdam, The Netherlands},
+  year      = {2020},
+  url       = {https://ceur-ws.org/Vol-2723/short33.pdf}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="jannidis2020confounding"><div class="t" lang="en">Confounding Variables in Sub-Genre Classification: Instructive Problems</div><div class="a">F. Jannidis, <b>L. Konle</b>, P. Leinen</div><div class="meta"><span class="v">DHd 2020 · Paderborn</span><a href="https://doi.org/10.5281/zenodo.4621840">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2020confounding,
+  author    = {Jannidis, Fotis and Konle, Leonard and Leinen, Peter},
+  title     = {{Confounding Variables in Sub-Genre Classification: Instructive Problems}},
+  booktitle = {DHd 2020: Konferenzabstracts},
+  address   = {Paderborn},
+  year      = {2020},
+  doi       = {10.5281/zenodo.4621840}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="jannidis2020representing"><div class="t" lang="en">Representing Genres with Distinctive Words</div><div class="a">F. Jannidis, <b>L. Konle</b></div><div class="meta"><span class="v">DH 2020 · Ottawa (online)</span><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2020representing,
+  author    = {Jannidis, Fotis and Konle, Leonard},
+  title     = {{Representing Genres with Distinctive Words}},
+  booktitle = {Digital Humanities 2020: Book of Abstracts},
+  address   = {Ottawa, Canada (online)},
+  year      = {2020}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2019</div><div>
+<div class="pub" id="jannidis2019thematic"><div class="t" lang="en">Thematic Complexity</div><div class="a">F. Jannidis, <b>L. Konle</b>, P. Leinen</div><div class="meta"><span class="v">DH 2019 · Utrecht</span><a href="https://doi.org/10.34894/DHHKKT">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2019thematic,
+  author    = {Jannidis, Fotis and Konle, Leonard and Leinen, Peter},
+  title     = {{Thematic Complexity}},
+  booktitle = {Digital Humanities 2019: Book of Abstracts},
+  address   = {Utrecht, The Netherlands},
+  year      = {2019},
+  doi       = {10.34894/DHHKKT}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="jannidis2019detection"><div class="t" lang="en">Detection of Scenes in Fiction</div><div class="a">F. Jannidis, E. Gius, M. Krug, A. Zehe, A. Hotho, F. Puppe, J. Krebs, N. Reiter, N. Wiedmer, <b>L. Konle</b></div><div class="meta"><span class="v">DH 2019 · Utrecht</span><a href="https://doi.org/10.34894/OOY9CE">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2019detection,
+  author    = {Jannidis, Fotis and Gius, Evelyn and Krug, Markus and Zehe, Albin and Hotho, Andreas and Puppe, Frank and Krebs, Jonathan and Reiter, Nils and Wiedmer, Nathalie and Konle, Leonard},
+  title     = {{Detection of Scenes in Fiction}},
+  booktitle = {Digital Humanities 2019: Book of Abstracts},
+  address   = {Utrecht, The Netherlands},
+  year      = {2019},
+  doi       = {10.34894/OOY9CE}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="jannidis2019makroanalytische"><div class="t" lang="de">Makroanalytische Untersuchung von Heftromanen</div><div class="a">F. Jannidis, <b>L. Konle</b>, P. Leinen</div><div class="meta"><span class="v">DHd 2019 · Frankfurt a. M.</span><a href="https://doi.org/10.5281/zenodo.4622094">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2019makroanalytische,
+  author    = {Jannidis, Fotis and Konle, Leonard and Leinen, Peter},
+  title     = {{Makroanalytische Untersuchung von Heftromanen}},
+  booktitle = {DHd 2019: Konferenzabstracts},
+  address   = {Frankfurt am Main},
+  year      = {2019},
+  doi       = {10.5281/zenodo.4622094}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="proisl2019dependenzbasierte"><div class="t" lang="de">Dependenzbasierte syntaktische Komplexitätsmaße</div><div class="a">T. Proisl, <b>L. Konle</b>, S. Evert, F. Jannidis</div><div class="meta"><span class="v">DHd 2019 · Frankfurt a. M.</span><a href="https://doi.org/10.5281/zenodo.4622255">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{proisl2019dependenzbasierte,
+  author    = {Proisl, Thomas and Konle, Leonard and Evert, Stephanie and Jannidis, Fotis},
+  title     = {{Dependenzbasierte syntaktische Komplexitätsmaße}},
+  booktitle = {DHd 2019: Konferenzabstracts},
+  address   = {Frankfurt am Main},
+  year      = {2019},
+  doi       = {10.5281/zenodo.4622255}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="konle2019word"><div class="t" lang="de">Word Embeddings für literarische Texte</div><div class="a"><b>L. Konle</b></div><div class="meta"><span class="v">M.A. thesis · University of Würzburg</span><a href="konle-ma-thesis.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@mastersthesis{konle2019word,
+  author    = {Konle, Leonard},
+  title     = {{Word Embeddings für literarische Texte}},
+  school    = {Julius-Maximilians-Universität Würzburg},
+  address   = {Würzburg},
+  year      = {2019},
+  url       = {https://lekonard.github.io/konle-ma-thesis.pdf}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+<div class="year"><div class="y">2018</div><div>
+<div class="pub" id="jannidis2018analysing"><div class="t" lang="en">Analysing Direct Speech in German Novels</div><div class="a">F. Jannidis, <b>L. Konle</b>, A. Zehe, A. Hotho, M. Krug</div><div class="meta"><span class="v">DHd 2018 · Cologne</span><a href="https://doi.org/10.5281/zenodo.4622455">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{jannidis2018analysing,
+  author    = {Jannidis, Fotis and Konle, Leonard and Zehe, Albin and Hotho, Andreas and Krug, Markus},
+  title     = {{Analysing Direct Speech in German Novels}},
+  booktitle = {DHd 2018: Konferenzabstracts},
+  address   = {Köln},
+  year      = {2018},
+  doi       = {10.5281/zenodo.4622455}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="krug2018annotation"><div class="t" lang="en">Annotation and Beyond: Using ATHEN Annotation and Text Highlighting Environment</div><div class="a">M. Krug, N. D. T. Tu, L. Weimer, I. Reger, <b>L. Konle</b>, F. Jannidis, F. Puppe</div><div class="meta"><span class="v">DHd 2018 · Cologne</span><a href="https://doi.org/10.5281/zenodo.4622465">doi</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{krug2018annotation,
+  author    = {Krug, Markus and Tu, Ngoc Duyen Tanja and Weimer, Lukas and Reger, Isabella and Konle, Leonard and Jannidis, Fotis and Puppe, Frank},
+  title     = {{Annotation and Beyond: Using ATHEN Annotation and Text Highlighting Environment}},
+  booktitle = {DHd 2018: Konferenzabstracts},
+  address   = {Köln},
+  year      = {2018},
+  doi       = {10.5281/zenodo.4622465}
+}</pre><button class="cp">copy</button></div></div>
+<div class="pub" id="proisl2018delta"><div class="t" lang="en">Delta vs. N-Gram Tracing: Evaluating the Robustness of Authorship Attribution Methods</div><div class="a">T. Proisl, S. Evert, F. Jannidis, C. Schöch, <b>L. Konle</b>, S. Pielström</div><div class="meta"><span class="v">LREC 2018 · Miyazaki</span><a href="http://www.lrec-conf.org/proceedings/lrec2018/pdf/835.pdf">pdf</a><button class="bt" aria-expanded="false">bibtex</button></div><div class="bib" hidden><pre>@inproceedings{proisl2018delta,
+  author    = {Proisl, Thomas and Evert, Stephanie and Jannidis, Fotis and Schöch, Christof and Konle, Leonard and Pielström, Steffen},
+  title     = {{Delta vs. N-Gram Tracing: Evaluating the Robustness of Authorship Attribution Methods}},
+  booktitle = {Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)},
+  publisher = {European Language Resources Association (ELRA)},
+  address   = {Miyazaki, Japan},
+  year      = {2018},
+  url       = {http://www.lrec-conf.org/proceedings/lrec2018/pdf/835.pdf}
+}</pre><button class="cp">copy</button></div></div>
+</div></div>
+  </div>
+</section>
+
+<section id="talks">
+  <h2>Talks</h2>
+  <h3>Invited talks</h3>
+  <ul class="talks">
+    <li><span class="t" lang="de">Wie komplex ist ein Text? Lexikalische, syntaktische und narrative Komplexität in der deutschsprachigen Gegenwartsliteratur</span><span class="meta">Guest lecture · Universität Mannheim · 3 November 2026 · DE</span></li>
+    <li><span class="t" lang="de">Lesen und lesen lassen: KI zur Analyse von Heftromanen</span><span class="meta">Zugang gestalten! 2025 // Künstliche Intelligenz · Deutsche Nationalbibliothek, Leipzig · 23 October 2025 · DE</span></li>
+    <li><a class="t" lang="en" href="https://cesta.stanford.edu/events/worlds-words-computational-insights-german-science-fiction">Worlds of Words: Computational Insights into German Science Fiction</a><span class="meta">with F. Jannidis and T. Hagen · Tuesday Lunch Seminar, CESTA, Stanford University · 18 February 2025 · EN</span></li>
+    <li><span class="t" lang="de">Literaturwissenschaft und KI: Ein Werkstattbericht aus den Computational Literary Studies</span><span class="meta">Guest lecture · Seminar „KI und Literatur“, Code &amp; Culture · Universität Potsdam · 29 January 2025 · DE</span></li>
+    <li><span class="t" lang="de">Science Fiction im Heftroman</span><span class="meta">with F. Jannidis · Conference “Which Market? Popular Writing between Entertainment and/or Edification” · Deutsches Literaturarchiv Marbach · 15 November 2024 · DE</span></li>
+    <li><span class="t" lang="de">Wie misst man literarischen Wandel? Digitale Analysen der Lyrik des Realismus und der Frühen Moderne</span><span class="meta">with M. Kröncke, F. Jannidis and S. Winko · Universität Hamburg · 30 November 2023 · DE</span></li>
+  </ul>
+  <h3>Workshops and symposia</h3>
+  <ul class="talks">
+    <li><span class="t" lang="de">Sex und Gewalt im deutschsprachigen Heftroman</span><span class="meta">with F. Jannidis and A. Hilger · Workshop „Der deutschsprachige Heftroman“ · Zentrum für Buchwissenschaft, LMU München · July 2023 · DE</span></li>
+    <li><span class="t" lang="de">Grenzen, Strukturen, Repräsentationen: Analyse von 20.000 Heftromanen</span><span class="meta">Workshop „Methoden quantitativer Textanalyse“ · Wissenschaftskolleg zu Berlin · November 2019 · DE</span></li>
+    <li><span class="t" lang="en">Machine Learning in Computational Literary Studies</span><span class="meta">with F. Jannidis · Workshop “Machine Learning Applications in the Social Sciences and the Humanities” · Coimbra Group, Working Group Social Sciences &amp; Humanities · University of Würzburg · October 2019 · EN</span></li>
+    <li><span class="t" lang="de">Word Embeddings: Stilometrie jenseits kontextloser Worthäufigkeiten</span><span class="meta">Early-career conference „Digitalität, Daten, Digital Humanities“ · Humboldt-Universität zu Berlin · September 2019 · DE</span></li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <h2>Teaching and workshops</h2>
+  <div class="two">
+    <div><h3>Workshops</h3><ul>
+      <li><a href="https://cesta.stanford.edu/events/workshop-local-ai-computational-literary-studies">Workshop on Local AI for Computational Literary Studies</a><span>with F. Jannidis and T. Hagen · CESTA, Stanford University · 20 February 2025</span></li>
+      <li><span lang="de">Topic Modeling mit Mallet und Python</span><span>RUB Summer School “TLDR” · Ruhr-Universität Bochum · August 2020</span></li>
+      <li>Natural Language Processing for Distant Reading<span>with A. Janco and D. Lassner · COST Action 16204 “Distant Reading for European Literary History” · Budapest 2019</span></li>
+      <li>Introduction to OCR and XML<span>with L. Burnard and C. Reul · Würzburg 2018</span></li>
+    </ul></div>
+    <div><h3>Courses</h3><ul>
+      <li>Spezielle Themen: Sentiment Analyses<span>Seminar · Summer 2027 (upcoming)</span></li>
+      <li>Forschungsmethoden in den Digital Humanities: Domain Adaptation<span>Winter 2020/21</span></li>
+      <li>Digital Humanities: Learning by Doing. Guidelines and Annotation<span>Winter 2019/20</span></li>
+      <li>Digital Humanities: Learning by Doing. Guidelines and Annotation<span>Summer 2019</span></li>
+      <li>Digital Humanities: Learning by Doing. Text Statistics<span>Winter 2018/19</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="reviewing">
+  <h2>Reviewing</h2>
+  <p class="sub">Peer review for conferences and journals in digital humanities and computational literary studies.</p>
+  <div class="two">
+    <div><h3>Conferences</h3><ul>
+      <li>Digital Humanities Conference<span>DH · ADHO</span></li>
+      <li>Jahrestagung der Digital Humanities im deutschsprachigen Raum<span>DHd</span></li>
+      <li>Conference on Computational Humanities Research<span>CHR</span></li>
+      <li>Annual Conference of Computational Literary Studies<span>JCLS conference</span></li>
+    </ul></div>
+    <div><h3>Journals</h3><ul>
+      <li>Journal of Computational Literary Studies<span>JCLS</span></li>
+      <li>Zeitschrift für digitale Geisteswissenschaften<span>ZfdG</span></li>
+    </ul></div>
+  </div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap ft">
+  <div>© 2026 Leonard Konle · no cookies · visitor counts by <a href="https://www.goatcounter.com">GoatCounter</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
+  <div class="colo" id="colo"></div>
+</div></footer>
+
+<script type="application/json" id="slider-data">{"text": "I am also interested in the complexity of literary texts. Complexity is understood as a property of the text, not of the reader: the number of its elements and of the relations between them. It has to be measured separately for vocabulary, syntax, themes and narrative structure. Type-token ratio and sentence length, the metrics shown with this text, are the simplest measures; others draw on dependency syntax or on plot models with subplots and temporal order.", "bpe": [["I", 40], ["Ġam", 716], ["Ġalso", 635], ["Ġinterested", 4609], ["Ġin", 287], ["Ġthe", 262], ["Ġcomplexity", 13357], ["Ġof", 286], ["Ġliterary", 16716], ["Ġtexts", 13399], [".", 13], ["ĠComplex", 19157], ["ity", 414], ["Ġis", 318], ["Ġunderstood", 7247], ["Ġas", 355], ["Ġa", 257], ["Ġproperty", 3119], ["Ġof", 286], ["Ġthe", 262], ["Ġtext", 2420], [",", 11], ["Ġnot", 407], ["Ġof", 286], ["Ġthe", 262], ["Ġreader", 9173], [":", 25], ["Ġthe", 262], ["Ġnumber", 1271], ["Ġof", 286], ["Ġits", 663], ["Ġelements", 4847], ["Ġand", 290], ["Ġof", 286], ["Ġthe", 262], ["Ġrelations", 2316], ["Ġbetween", 1022], ["Ġthem", 606], [".", 13], ["ĠIt", 632], ["Ġhas", 468], ["Ġto", 284], ["Ġbe", 307], ["Ġmeasured", 8630], ["Ġseparately", 13869], ["Ġfor", 329], ["Ġvocabulary", 25818], [",", 11], ["Ġsyntax", 15582], [",", 11], ["Ġthemes", 13460], ["Ġand", 290], ["Ġnarrative", 8689], ["Ġstructure", 4645], [".", 13], ["ĠType", 5994], ["-", 12], ["token", 30001], ["Ġratio", 8064], ["Ġand", 290], ["Ġsentence", 6827], ["Ġlength", 4129], [",", 11], ["Ġthe", 262], ["Ġmetrics", 20731], ["Ġshown", 3402], ["Ġwith", 351], ["Ġthis", 428], ["Ġtext", 2420], [",", 11], ["Ġare", 389], ["Ġthe", 262], ["Ġsimplest", 24043], ["Ġmeasures", 5260], [";", 26], ["Ġothers", 1854], ["Ġdraw", 3197], ["Ġon", 319], ["Ġdependency", 20203], ["Ġsyntax", 15582], ["Ġor", 393], ["Ġon", 319], ["Ġplot", 7110], ["Ġmodels", 4981], ["Ġwith", 351], ["Ġsub", 850], ["pl", 489], ["ots", 1747], ["Ġand", 290], ["Ġtemporal", 21964], ["Ġorder", 1502], [".", 13]], "idf": {"a": 1.302, "also": 2.762, "am": 3.018, "and": 1.372, "are": 1.934, "as": 2.072, "be": 1.84, "between": 3.664, "complexity": 7.181, "dependency": 9.052, "draw": 5.561, "elements": 6.219, "for": 1.594, "has": 2.398, "i": 1.437, "in": 1.467, "interested": 4.17, "is": 1.478, "it": 1.587, "its": 3.423, "length": 5.939, "literary": 7.8, "measured": 6.874, "measures": 6.378, "metrics": 9.052, "models": 5.726, "narrative": 8.542, "not": 1.9, "number": 3.804, "of": 1.387, "on": 1.79, "or": 1.966, "order": 4.102, "others": 4.016, "plot": 6.874, "property": 5.801, "ratio": 6.54, "reader": 6.367, "relations": 6.581, "sentence": 6.301, "separately": 6.855, "shown": 5.389, "simplest": 7.848, "structure": 5.881, "subplots": 10.844, "syntax": 7.9, "temporal": 8.446, "text": 4.915, "texts": 6.685, "the": 1.18, "them": 2.793, "themes": 8.765, "this": 1.777, "to": 1.29, "type-token": 10.844, "understood": 6.171, "vocabulary": 8.898, "with": 1.849}, "idf_corpus": "the 20 Newsgroups corpus (18,846 documents)"}</script>
+<script src="main.js"></script>
+</body>
+</html>
