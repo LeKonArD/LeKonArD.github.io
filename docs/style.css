@@ -126,7 +126,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-of
 .bib{position:relative;margin-top:10px}
 .bib pre{margin:0;padding:14px 16px;background:light-dark(#f5f5f2,#1b1c20);border-left:3px solid var(--pink);font:12px/1.55 var(--mono);overflow-x:auto;white-space:pre}
 .cp{position:absolute;top:8px;right:8px;font:12px var(--mono);min-height:30px;padding:0 12px;border:0;border-radius:999px;background:var(--pink);color:#111;cursor:pointer}
-.allbib{font:13px var(--mono);margin:4px 0 28px}
+.allbib{font:13px var(--mono);margin:18px 0 32px}
 
 /* talks */
 #talks h3{font-weight:500;font-size:19px;margin:28px 0 4px}
